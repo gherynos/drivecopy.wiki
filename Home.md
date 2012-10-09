@@ -1,1 +1,4 @@
-Welcome to the DriveCopy wiki!
+### Getting Started
+
+* [[How To]]
+* [[README|http://github.com/Gherynos/DriveCopy/#readme]]
