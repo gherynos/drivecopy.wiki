@@ -3,9 +3,11 @@
 Usage and command line options for Drive Copy:
 
 ```bash
-usage: java -jar drivecopy.jar [OPTIONS] <MODE> <ENTRY>
+usage: java -jar drivecopy.jar [OPTIONS] <MODE> [ENTRY]
 Utility to download, replace and upload Google Drive binary files.
 
+ -c,--checkmd5           compare uploaded/downloaded local file MD5
+                         summary with the one of the remote entry.
  -D,--delete             delete local file/directory after remote entry
                          uploaded/replaced.
  -d,--directory <path>   where path is the local directory to
@@ -13,13 +15,22 @@ Utility to download, replace and upload Google Drive binary files.
                          a single remote file).
  -f,--file <path>        where path is the file to
                          upload/download/replace.
+ -F,--force              forces the creation of the remote entry when
+                         replace is selected and the entry doesn't exist.
  -L,--log <file>         where file is the log file to write
  -l,--level <num>        where num is the compression level from 0 to 9.
                          Used when uploading/replacing directories. The
                          default value is 0.
+ -m,--mimetype <type>    where type is the MIME type string to set for the
+                         remote entry. The default values are
+                         'application/octet-stream' for files and
+                         'application/zip' for compressed directories.
+ -s,--skiprevision       do not create a new revision when replacing
+                         remote entry.
 
 MODE can be download/replace/upload.
-ENTRY is the name of the entry in Google Drive.
+ENTRY is the name of the entry in Google Drive; if not set, the name of
+the local file/directory will be used.
 ```
 
 ## Examples
@@ -55,6 +66,6 @@ This command creates a ZIP file with a compression level 9 containing all the fi
 ### Restore a directory
 
 ```bash
-$ java -jar drivecopy -d . download <drive_entry>
+$ java -jar drivecopy -d <local_directory> download <drive_entry>
 ```
 This command downloads the ZIP file contained into the entry `<drive_entry>` and extracts its content in the current folder.
