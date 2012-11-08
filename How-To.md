@@ -2,7 +2,7 @@
 
 Usage and command line options for Drive Copy:
 
-```bash
+```
 usage: java -jar drivecopy.jar [OPTIONS] <MODE> [ENTRY]
 Utility to download, replace and upload Google Drive binary files.
 
