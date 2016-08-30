@@ -4,7 +4,7 @@ In order to work Drive Copy needs three information:
 * Authorization code.
 
 The application will ask to insert them via console the first time it tries to reach Google Drive.
-The three information, after inserted, will be stored in a configuration file called `drivecopy.properties`.
+The required information, after inserted and processed, will be stored in a configuration file called `drivecopy.properties`.
 
 ## Steps to obtain `Client ID` and `Client Secret`
 
@@ -22,6 +22,6 @@ _(steps taken from [Google AdWords API authentication guide](https://developers.
 ## Steps to obtain `Authorization code`
 
 * After Client ID and Client Secret has been inserted, the application will show an URL.
-* Enter the URL in a browser and eventually login to Google.
+* Enter the URL in a browser and, if not already, login to Google.
 * Authorize the application.
 * Copy the response code from the webpage and paste it in the console.
