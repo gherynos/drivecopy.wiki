@@ -8,17 +8,16 @@ The three information, after inserted, will be stored in a configuration file ca
 
 ## Steps to obtain `Client ID` and `Client Secret`
 
-* Create an API project in the [Google APIs Console](https://code.google.com/apis/console/).
-* Select the **Services** tab in your API project, and enable the Drive API.
-* Select the **API Access** tab in your API project, and click **Create an OAuth 2.0 client ID**.
-* In the **Branding Information** section, provide a name for your application (e.g. "Drive Copy"), and click **Next**. Providing a product logo is optional.
-* In the **Client ID Settings** section, do the following:
- * Select **Installed application** for the **Application type**.
- * Select **Other** for the **Installed application type**.
- * Click **Create Client ID**.
-* In the **API Access** page, locate the section **Client ID for installed applications** and note or copy the two pieces of information you'll need later: the `Client ID` and the `Client Secret`.
+* Open the [Google API Console Credentials page](https://console.developers.google.com/apis/credentials).
+* From the project drop-down, choose **Create a new project**, enter a name for the project, and optionally, edit the provided project ID. Click **Create**.
+* Select the **Library** page in your API project, and enable the Drive API.
+* On the Credentials page, select **Create credentials**, then select **OAuth client ID**.
+* You may be prompted to set a product name on the Consent screen; if so, click **Configure consent screen**, supply the requested information, and click **Save** to return to the Credentials screen.
+* Select **Other** for the **Application type**, and enter any additional information required.
+* Click **Create**.
+* On the page that appears, copy the **client ID** and **client secret** to your clipboard, as you will need them when you configure your application.
 
-_(steps taken from [Google Drive SDK quickstart](https://developers.google.com/drive/quickstart))_
+_(steps taken from [Google AdWords API authentication guide](https://developers.google.com/adwords/api/docs/guides/authentication))_
 
 ## Steps to obtain `Authorization code`
 
