@@ -6,25 +6,25 @@ Usage and command line options for Drive Copy:
 usage: java -jar drivecopy.jar [OPTIONS] <MODE> [ENTRY]
 Utility to download, replace and upload Google Drive binary files.
 
- -c,--checkmd5               compare uploaded/downloaded local file MD5
-                             summary with the one of the remote entry.
+ -a,--archive                skip replace/download if local file and
+                             remote entry MD5 summaries are the same.
  -C,--configuration <path>   where path is the path of the configuration
                              file. The default value is
                              'drivecopy.properties' in the same directory.
- -D,--delete                 delete local file/directory after remote
-                             entry uploaded/replaced.
  -d,--directory <path>       where path is the local directory to
                              upload/download/replace (it will be archived
                              into a single remote file).
+ -D,--delete                 delete local file/directory after remote
+                             entry uploaded/replaced.
  -f,--file <path>            where path is the file to
                              upload/download/replace.
  -F,--force                  forces the creation of the remote entry when
                              replace is selected and the entry doesn't
                              exist.
- -L,--log <file>             where file is the log file to write
  -l,--level <num>            where num is the compression level from 0 to
                              9. Used when uploading/replacing directories.
                              The default value is 0.
+ -L,--log <file>             where file is the log file to write
  -m,--mimetype <type>        where type is the MIME type string to set for
                              the remote entry. The default values are
                              'application/octet-stream' for files and
@@ -33,6 +33,8 @@ Utility to download, replace and upload Google Drive binary files.
                              remote entry.
  -t,--tree                   create remote folders tree if one or more
                              remote folders are not found.
+ -T,--terse                  set terse output.
+ -v,--verbose                set verbose output.
 
 MODE can be download/replace/upload.
 ENTRY is the path of the entry in Google Drive (i.e. "Test Folder/Another
