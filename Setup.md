@@ -10,7 +10,7 @@ The three information, after inserted, will be stored in a configuration file ca
 
 * Open the [Google API Console Credentials page](https://console.developers.google.com/apis/credentials).
 * From the project drop-down, choose **Create a new project**, enter a name for the project, and optionally, edit the provided project ID. Click **Create**.
-* Select the **Library** page in your API project, and enable the Drive API.
+* Select the **Library** page in your API project, and enable the **Drive API**.
 * On the Credentials page, select **Create credentials**, then select **OAuth client ID**.
 * You may be prompted to set a product name on the Consent screen; if so, click **Configure consent screen**, supply the requested information, and click **Save** to return to the Credentials screen.
 * Select **Other** for the **Application type**, and enter any additional information required.
